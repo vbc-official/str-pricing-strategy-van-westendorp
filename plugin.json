@@ -1,0 +1,17 @@
+{
+  "name": "str-pricing-strategy-van-westendorp",
+  "displayName": "Pricing Research Using Van Westendorp and Willingness-to-Pay Tiers (Nghiên cứu định giá bằng Van Westendorp và thiết kế gói theo mức sẵn lòng chi)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-pricing-strategy-van-westendorp",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Pricing Research Using Van Westendorp and Willingness-to-Pay Tiers | Nghiên cứu định giá bằng Van Westendorp và thiết kế gói theo mức sẵn lòng chi - Thực hiện khảo sát mức độ sẵn lòng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-pricing-strategy-van-westendorp (Nghiên cứu định giá bằng Van Westendorp và thiết kế gói theo mức sẵn lòng chi) to my current task",
+    "Validate inputs and checklist for str-pricing-strategy-van-westendorp"
+  ]
+}
